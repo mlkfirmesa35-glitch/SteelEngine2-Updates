@@ -1,0 +1,24 @@
+# Arquivos de compilação e binários
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.sys
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Arquivos do Visual Studio
+.vs/
+*.sdf
+*.opensdf
+*.VC.db
+*.ipch
+*.user
+
+# Arquivos temporários do sistema e logs
+*.log
+*.tmp

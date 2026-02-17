@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Arquivos de Origem">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Arquivos de Cabeçalho">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Arquivos de Recurso">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Arquivos de Cabeçalho\Header Files">
+      <UniqueIdentifier>{1474ff75-0e29-4665-ab2c-1ea4a307bee5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Soucer Files">
+      <UniqueIdentifier>{df5e2b3a-0a19-4e56-88aa-b922c64a7e5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{ffb5ad28-9257-4048-81c7-eea25c7ad4c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Features">
+      <UniqueIdentifier>{9a7c24fb-7081-4e5a-acd1-f1f9485147a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{dfe5572f-3f8f-4bf0-a028-ed11b17dd1f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{84f2f7c2-6c2e-475c-ac84-ca357a35822c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Offsets.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Driver.hpp">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector.hpp">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VMatrix.hpp">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Render.hpp">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menu.hpp">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D3D11Renderer.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menu.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui_impl_dx11.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Hook.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ESP.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Overlay.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuStyle.h">
+      <Filter>Features</Filter>
+    </ClInclude>
+    <ClInclude Include="Render.h">
+      <Filter>Features</Filter>
+    </ClInclude>
+    <ClInclude Include="Globals.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui_impl_glfw.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui_impl_opengl3.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui_impl_win32.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui_internal.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imstb_rectpack.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imstb_textedit.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imstb_truetype.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Driver.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="imconfig.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="utils.hpp">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="nt.hpp">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Callbacks.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ScopeData.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ScopeTransform.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GameFunctions.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MathTypes.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CircularBuffer.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Prediction.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IngameHooks.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Aimbot.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalDefines.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RendererGlobal.h">
+      <Filter>Arquivos de Cabeçalho\Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_impl_dx11.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Hook.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ESP.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Globals.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_demo.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_draw.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_tables.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_widgets.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_impl_win32.cpp">
+      <Filter>Arquivos de Origem</Filter>
+    </ClCompile>
+    <ClCompile Include="utils.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Callbacks.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Aimbot.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InternalMain.cpp">
+      <Filter>Soucer Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
